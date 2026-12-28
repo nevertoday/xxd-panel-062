@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 062｜Clever Clumsy Line: compresses the key subject, pose and relationship of a photo into one central figure and a few small symbols, drawn in loose, slightly clumsy black pen lines that wobble, break and show small corrections, on a near-white tinted paper ground, with a single accent colour taken from the photo used on only one or two tiny spots, generous planned whitespace and a few handwritten or minimal printed words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-062 or asks for naive black line drawing, one-accent-colour minimal sketch or witty clumsy-line editorial art from a photo.",
-  "short_description": "聪明笨拙线：用稚拙黑线和一枚原照片强调色，留下照片里最聪明的一个瞬间",
+  "short_description": "歪扭黑线稿·单色点缀·素白记事本：用稚拙黑线和一枚原照片强调色，留下照片里最聪明的一个瞬间",
   "zh-CN": {
-    "name": "聪明笨拙线",
+    "name": "歪扭黑线稿·单色点缀·素白记事本",
+    "old_name": "聪明笨拙线",
+    "open": "线条歪歪扭扭的，好多地方还断着，整张图看着却很干净。原图里颜色再多，画里也只留一种。",
+    "points": [
+      {
+        "title": "几根黄线指着那句话",
+        "text": "撑门框背影那张，几根黄线从兜帽后面散开，把逆光画了出来。短线斜着指向右上角，对上「前路更明亮」那句英文，光一指过去，图和字就接上了话。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "方本子旁边悬着个小卷",
+        "text": "桌上粉色「冬」字本那张，本子立在底线上，四边很规矩。偏偏右下侧悬着一笔打卷弧线，和框、底线都断着。它破了本子的板正，又呼应着左边的字，把右下空白补匀了。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "怎么画出拙气又不显得潦草？把线和色分开管就行。线条要写清楚，让它微微发抖、有些地方断开，再留点重描的痕迹；颜色只从原图里借一种，点在局部，浅纸底自然就干净了。",
+    "trick_prompt": "极简黑色钢笔线稿，线条微抖、局部断开不闭合，保留重描笔触；只提原图一种颜色点缀局部，配浅白纸底大留白与手写短句。",
+    "when": "主体简单、自己带着一处亮色的照片：逆光里的人影、桌上的摆件、窗台上的花。",
     "tagline": "用稚拙黑线和一枚原照片里的颜色，画出照片里最值得记住的瞬间。",
     "look": "照片被压缩成一个核心图形加几个小符号，主体身份和关键关系一眼能认出。线条是随手的黑色钢笔线，粗细不匀、略抖、会断开，还留着画错后的修正痕迹。底色是接近白色的浅色，略带原照片的冷暖；全画面只有一种从照片里取来的强调色，落在一两处很小的地方。大片留白，配一句随手写下的话或几个词，手写字和极简印刷字都可能出现。",
     "traits": ["极简黑线", "单一强调色", "聪明笨拙", "浅色纸底", "专业留白"],
