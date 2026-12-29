@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 062｜Clever Clumsy Line
+# XXD Panel 062｜Crooked Black Lines · Single-Colour Accent · Plain Notebook
 
 **Draws the one moment worth remembering in your photo with naive black lines and a single colour from the photo.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The lines wobble and break off in plenty of places, yet the whole page still looks clean. No matter how many colours are in the photo, the drawing cuts them down to a single-colour accent.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="Yellow lines point to the words"><br><strong>Yellow lines point to the words</strong><br>In the one with the person seen from behind, bracing against the doorframe, a few yellow lines fan out from behind the hood to capture the backlight. The ones on the right slant up towards the top right, lining up with “a brighter way ahead”. Once the light points that way, the drawing and the words start talking to each other.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="A little curl beside the square notebook"><br><strong>A little curl beside the square notebook</strong><br>In the one with the pink “冬” (winter) notebook on the table, the notebook has four neat edges and sits on a ground line. Off to the lower right, though, a single looping curl floats free, disconnected from both the notebook's outline and the ground line. It breaks up the notebook's stiffness, echoes the writing on the left, and balances out the empty space in the bottom right.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you get that clumsy charm without looking sloppy? Manage the lines and the colour separately. Describe the linework clearly in your prompt: slightly jittery, partially disconnected, with a few retraced lines left in. For the single-colour accent, borrow just one hue from the photo and keep it to a few small spots, so the pale paper background stays clean all by itself.
+
+Copy this line:
+
+> Minimalist black pen line drawing with slightly jittery lines, partially disconnected strokes and unclosed outlines, keeping retraced marks. Pull one colour from the original photo as a single-colour accent in small spots, on a pale off-white paper background with generous white space and a short handwritten phrase.
+
+**When to use it:** Photos with a simple subject and one bright spot of colour of their own: a backlit figure, a small object on a desk, or flowers on a windowsill.
+
+**Formerly:** Clever Clumsy Line<br>**Keywords:** Minimal black line · One accent colour · Clever clumsiness · Pale paper ground · Considered whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 062 prompt.
 
-- **What it looks like:** The photo is reduced to one central figure and a few small symbols, and the subject and its key relationship stay easy to recognise. The lines are casual black pen strokes: uneven, slightly shaky, sometimes broken, with small corrections left in. The ground is a near-white tint that follows the photo's warmth or coolness, and the only colour is one accent taken from the photo, used on one or two tiny spots. Large areas stay empty, with a casual line of text or a few words in handwriting or minimal print.
-- **Keywords:** Minimal black line · One accent colour · Clever clumsiness · Pale paper ground · Considered whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 

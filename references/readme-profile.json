@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 062｜Clever Clumsy Line: compresses the key subject, pose and relationship of a photo into one central figure and a few small symbols, drawn in loose, slightly clumsy black pen lines that wobble, break and show small corrections, on a near-white tinted paper ground, with a single accent colour taken from the photo used on only one or two tiny spots, generous planned whitespace and a few handwritten or minimal printed words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-062 or asks for naive black line drawing, one-accent-colour minimal sketch or witty clumsy-line editorial art from a photo.",
+  "skill_description": "XXD Panel 062｜Crooked Black Lines · Single-Colour Accent · Plain Notebook: compresses the key subject, pose and relationship of a photo into one central figure and a few small symbols, drawn in loose, slightly clumsy black pen lines that wobble, break and show small corrections, on a near-white tinted paper ground, with a single accent colour taken from the photo used on only one or two tiny spots, generous planned whitespace and a few handwritten or minimal printed words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-062 or asks for naive black line drawing, one-accent-colour minimal sketch or witty clumsy-line editorial art from a photo. Formerly Clever Clumsy Line.",
   "short_description": "歪扭黑线稿·单色点缀·素白记事本：用稚拙黑线和一枚原照片强调色，留下照片里最聪明的一个瞬间",
   "zh-CN": {
     "name": "歪扭黑线稿·单色点缀·素白记事本",
@@ -35,7 +35,24 @@
     ]
   },
   "en": {
-    "name": "Clever Clumsy Line",
+    "name": "Crooked Black Lines · Single-Colour Accent · Plain Notebook",
+    "old_name": "Clever Clumsy Line",
+    "open": "The lines wobble and break off in plenty of places, yet the whole page still looks clean. No matter how many colours are in the photo, the drawing cuts them down to a single-colour accent.",
+    "points": [
+      {
+        "title": "Yellow lines point to the words",
+        "text": "In the one with the person seen from behind, bracing against the doorframe, a few yellow lines fan out from behind the hood to capture the backlight. The ones on the right slant up towards the top right, lining up with “a brighter way ahead”. Once the light points that way, the drawing and the words start talking to each other.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "A little curl beside the square notebook",
+        "text": "In the one with the pink “冬” (winter) notebook on the table, the notebook has four neat edges and sits on a ground line. Off to the lower right, though, a single looping curl floats free, disconnected from both the notebook's outline and the ground line. It breaks up the notebook's stiffness, echoes the writing on the left, and balances out the empty space in the bottom right.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "How do you get that clumsy charm without looking sloppy? Manage the lines and the colour separately. Describe the linework clearly in your prompt: slightly jittery, partially disconnected, with a few retraced lines left in. For the single-colour accent, borrow just one hue from the photo and keep it to a few small spots, so the pale paper background stays clean all by itself.",
+    "trick_prompt": "Minimalist black pen line drawing with slightly jittery lines, partially disconnected strokes and unclosed outlines, keeping retraced marks. Pull one colour from the original photo as a single-colour accent in small spots, on a pale off-white paper background with generous white space and a short handwritten phrase.",
+    "when": "Photos with a simple subject and one bright spot of colour of their own: a backlit figure, a small object on a desk, or flowers on a windowsill.",
     "tagline": "Draws the one moment worth remembering in your photo with naive black lines and a single colour from the photo.",
     "look": "The photo is reduced to one central figure and a few small symbols, and the subject and its key relationship stay easy to recognise. The lines are casual black pen strokes: uneven, slightly shaky, sometimes broken, with small corrections left in. The ground is a near-white tint that follows the photo's warmth or coolness, and the only colour is one accent taken from the photo, used on one or two tiny spots. Large areas stay empty, with a casual line of text or a few words in handwriting or minimal print.",
     "traits": ["Minimal black line", "One accent colour", "Clever clumsiness", "Pale paper ground", "Considered whitespace"],
@@ -51,10 +68,27 @@
     ]
   },
   "ja": {
-    "name": "賢くて不器用な線",
-    "tagline": "素朴な黒い線と写真から取った一色だけで、写真のいちばん覚えておきたい瞬間を描きます。",
+    "name": "ゆがんだ黒の線画・1色の部分着彩・白いメモ帳",
+    "old_name": "賢くて不器用な線",
+    "open": "線はゆがんでいて、あちこち途中で切れているのに、画面全体はすっきりと整っています。元の写真にどれだけ色があっても、絵に残すのは1色だけです。",
+    "points": [
+      {
+        "title": "あの言葉を指す黄色の線",
+        "text": "ドア枠に手をかける後ろ姿の1枚では、フードの後ろから数本の黄色の線が広がり、逆光を描き出しています。短い線が右上へ斜めに伸びて、英語の「a brighter way ahead」（この先はもっと明るい）のほうを向いています。光が言葉へ視線を導くので、絵と文字が自然につながります。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "四角いノートの脇に浮く、くるりとした線",
+        "text": "机の上にあるピンクの「冬」ノートの1枚では、ノートが下の線の上に立っていて、四辺がきっちり整っています。なのに右下には、くるりと巻いた1本の線がぽつんと浮かんでいて、枠にも下の線にもつながっていません。この1本がノートの堅さをほどき、左側の文字と呼応しながら、右下の余白をバランスよく埋めています。",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "雑に見せずに素朴な味を出すにはどうすればいいか。線と色を分けて指定するだけです。線は「わずかに震える、所どころ切れている、描き直した跡が残る」と具体的に書き、色は元の写真から1色だけ借りて部分着彩にとどめます。こうすると、明るい紙の地が自然とすっきり残ります。",
+    "trick_prompt": "ミニマルな黒いペンの線画。線はわずかに震え、所どころ切れて閉じきらず、描き直した跡を残す。元の写真から1色だけ抜き出して部分着彩に使い、白に近い明るい紙の地とたっぷりの余白、手書きの短い言葉を添える。",
+    "when": "被写体がシンプルで、1か所だけ明るい色がある写真。逆光の中の人のシルエット、机の上の小物、窓辺の花などが合います。",
+    "tagline": "素朴な黒い線と元の写真から取った1色だけで、いちばん覚えておきたい瞬間を描きます。",
     "look": "写真は一つの中心となる形と少しの記号にまで絞り込まれ、主役と大事な関係はひと目でわかります。線は気ままな黒いペン線で、太さが揃わず、少し震え、途切れ、描き直しの跡も残ります。地は写真の色温度に寄せたほぼ白の淡い色で、色は写真から取ったアクセントカラー一色だけ、それも一、二か所のごく小さな部分にだけ置かれます。余白を大きくとり、手書きや簡素な活字でひと言か数語を添えます。",
-    "traits": ["ミニマルな黒線", "アクセントカラー一色", "賢い不器用さ", "淡い紙の地", "計算された余白"],
+    "traits": ["ミニマルな黒い線", "1色の差し色", "気の利いた不器用さ", "明るい紙の地", "計算された余白"],
     "good": [
       "小さな動きや表情がある写真：伸びをする猫、振り返る人、物を手渡す手",
       "二つのものの関係がはっきりした場面：犬の散歩、向かい合って座る二人、傘をさす人",
@@ -67,10 +101,27 @@
     ]
   },
   "ko": {
-    "name": "영리하고 서툰 선",
-    "tagline": "서툰 검은 선과 사진 속 한 가지 색만으로 사진에서 가장 기억할 만한 순간을 그립니다.",
+    "name": "삐뚤빼뚤 검은 선 · 단색 포인트 채색 · 흰 메모장",
+    "old_name": "영리하고 서툰 선",
+    "open": "선이 삐뚤빼뚤하고 중간중간 끊겨 있는데도, 그림 전체는 참 깔끔해요. 원본 사진에 색이 아무리 많아도 그림에는 딱 한 가지만 남겨요.",
+    "points": [
+      {
+        "title": "그 문장을 가리키는 노란 선 몇 줄",
+        "text": "문틀을 짚고 선 뒷모습 그림이에요. 후드 뒤로 노란 선 몇 줄이 퍼져 나가며 역광을 표현했어요. 짧은 선들이 오른쪽 위로 비스듬히 뻗어 영어 문구 'a brighter way ahead'(더 밝은 앞길)를 가리켜요. 빛이 그쪽을 향하면서 그림과 문장이 자연스럽게 말을 주고받아요.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "네모난 노트 옆, 동그랗게 말려 떠 있는 선",
+        "text": "책상 위 분홍색 '冬'(겨울) 자 노트 그림이에요. 노트가 바닥선 위에 놓여 있고 네 변이 꽤 단정해요. 그런데 오른쪽 아래에 동그랗게 말린 곡선 하나가 노트 테두리와도, 바닥선과도 끊긴 채 떠 있어요. 이 한 획이 노트의 딱딱함을 풀어 주고 왼쪽 글씨와도 호흡을 맞춰, 오른쪽 아래 여백을 고르게 채워 줘요.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "서투른 맛은 살리면서 지저분해 보이지 않게 하려면 선과 색을 따로 다루면 돼요. 선은 살짝 떨리고 군데군데 끊어지며 덧그린 흔적이 남도록 분명하게 적어 주세요. 색은 원본 사진에서 딱 한 가지만 가져와 단색 포인트 채색으로 일부에만 얹으면, 연한 종이 바탕이 자연스럽게 깔끔해져요.",
+    "trick_prompt": "미니멀한 검은 만년필 선화, 살짝 떨리고 부분적으로 끊겨 닫히지 않는 선, 덧그린 흔적 유지. 원본 사진의 한 가지 색만 일부에 쓴 단색 포인트 채색, 연한 미색 종이 바탕의 넓은 여백과 짧은 손글씨 문구.",
+    "when": "피사체가 단순하고 밝은 색이 한 곳에 살아 있는 사진에 잘 어울려요. 역광 속 사람의 실루엣, 책상 위 소품, 창턱에 놓인 꽃 같은 사진이요.",
+    "tagline": "삐뚤빼뚤한 검은 선과 원본 사진의 색 하나로 사진 속 가장 기억할 만한 순간을 그립니다.",
     "look": "사진은 중심 형태 하나와 작은 기호 몇 개로 줄어들지만, 주인공과 핵심 관계는 한눈에 알아볼 수 있습니다. 선은 무심한 검은 펜 선으로 굵기가 고르지 않고 살짝 떨리며 끊기기도 하고, 고쳐 그린 흔적도 남습니다. 바탕은 사진의 색온도를 따른 거의 흰색에 가까운 연한 색이고, 색은 사진에서 뽑은 강조색 하나뿐이며 아주 작은 한두 곳에만 들어갑니다. 여백을 넓게 두고 손글씨나 간결한 활자로 한 문장이나 몇 단어를 곁들입니다.",
-    "traits": ["미니멀 검은 선", "강조색 하나", "영리한 서툶", "연한 종이 바탕", "계산된 여백"],
+    "traits": ["미니멀한 검은 선", "단일 포인트 컬러", "영리한 서투름", "연한 종이 바탕", "계산된 여백"],
     "good": [
       "작은 동작이나 표정이 담긴 사진: 기지개 켜는 고양이, 뒤돌아보는 사람, 무언가를 건네는 손",
       "둘 사이의 관계가 분명한 장면: 강아지 산책, 마주 앉은 두 사람, 우산을 쓴 사람",
@@ -83,10 +134,27 @@
     ]
   },
   "ar": {
-    "name": "خط ذكي وأخرق",
-    "tagline": "يرسم اللحظة الأجدر بالتذكّر في صورتك بخطوط سوداء عفوية ولون واحد مأخوذ من الصورة.",
+    "name": "رسم خطي أسود مرتجف · تلوين جزئي بلون واحد · مفكرة بيضاء",
+    "old_name": "خط ذكي وأخرق",
+    "open": "الخطوط مرتجفة ومتقطعة في مواضع كثيرة، لكن الرسم يبقى نظيفاً. ومهما كثرت الألوان في الصورة الأصلية، يكتفي الرسم بتلوين جزئي بلون واحد.",
+    "points": [
+      {
+        "title": "بضعة خطوط صفراء تشير إلى العبارة",
+        "text": "في رسم الشخص الظاهر من الخلف والمستند بيديه إلى جانبي إطار الباب، تنطلق بضعة خطوط صفراء من خلف القلنسوة لتصوّر الإضاءة الخلفية. تميل الخطوط القصيرة على اليمين نحو الزاوية العلوية اليمنى باتجاه عبارة «a brighter way ahead» (طريق أكثر إشراقاً أمامك). وبمجرد أن يشير الضوء إليها، يتصل الرسم بالكلمات وكأنهما يتحاوران.",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "خط ملتفّ يطفو بجانب الدفتر",
+        "text": "في رسم الدفتر الوردي الموضوع فوق الطاولة، والذي يحمل الحرف الصيني «冬» (بمعنى الشتاء)، يستقر الدفتر على خط القاعدة بأضلاع أربعة منتظمة. غير أن خطاً مقوّساً ملتفّاً واحداً يطفو أسفل اليمين، منفصلاً عن الإطار وعن خط القاعدة. يكسر هذا الخط جمود الدفتر، ويتناغم مع الكتابة على اليسار، ويوازن المساحة البيضاء في الزاوية السفلية اليمنى.",
+        "sample": "sample-09.png"
+      }
+    ],
+    "trick": "كيف تجمع بين العفوية ونظافة التكوين من دون أن يبدو الرسم مهملاً؟ اضبط الخط واللون بشكل منفصل. اطلب خطوطاً مرتجفة قليلاً ومتقطعة في بعض المواضع، مع إبقاء آثار إعادة رسم الخطوط. بعد ذلك اكتفِ بتلوين جزئي بلون واحد مأخوذ من الصورة الأصلية في موضع محدود، فتبقى الخلفية الورقية البيضاء الفاتحة نظيفة تلقائياً.",
+    "trick_prompt": "رسم خطي أسود بسيط بقلم حبر، بخطوط مرتجفة قليلاً ومتقطعة وغير مغلقة جزئياً، مع إبقاء آثار إعادة رسم الخطوط؛ تلوين جزئي بلون واحد فقط مستخرج من الصورة الأصلية في موضع محدود، على خلفية ورقية بيضاء فاتحة بمساحة بيضاء واسعة وعبارة قصيرة مكتوبة بخط اليد.",
+    "when": "صور ذات عنصر رئيسي بسيط يحمل لوناً ساطعاً واحداً: صورة ظلية لشخص في إضاءة خلفية، أو قطعة زينة على الطاولة، أو زهور على حافة النافذة.",
+    "tagline": "يرسم اللحظة الأكثر جدارةً بالتذكّر بخطوط سوداء مرتجفة وعفوية وبلون واحد مأخوذ من الصورة الأصلية.",
     "look": "تُختزل الصورة إلى شكل محوري واحد وبضعة رموز صغيرة، ويبقى العنصر الرئيسي وعلاقته الأساسية واضحين من النظرة الأولى. الخطوط ضربات قلم أسود عفوية، متفاوتة السماكة ومرتعشة قليلاً ومتقطعة أحياناً، وتبقى فيها آثار التصحيح. الخلفية لون فاتح قريب من الأبيض يتبع دفء الصورة أو برودتها، ولا يظهر إلا لون مميّز واحد من الصورة في موضع أو موضعين صغيرين جداً. تبقى مساحات واسعة فارغة، مع جملة عابرة أو كلمات قليلة بخط اليد أو بحرف مطبعي بسيط.",
-    "traits": ["خط أسود بسيط", "لون مميّز واحد", "خرق ذكي", "أرضية ورقية فاتحة", "فراغ مدروس"],
+    "traits": ["رسم خطي أسود بسيط", "تلوين جزئي بلون واحد", "عفوية ذكية", "خلفية ورقية فاتحة", "مساحة بيضاء مدروسة"],
     "good": [
       "صور تقوم على حركة أو تعبير صغير: قطة تتمطّى، شخص يلتفت، يد تناول شيئاً",
       "مشاهد فيها علاقة واضحة بين عنصرين: تنزيه كلب، شخصان جالسان متقابلين، شخص تحت مظلة",

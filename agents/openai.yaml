@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-062"
   short_description: "歪扭黑线稿·单色点缀·素白记事本：用稚拙黑线和一枚原照片强调色，留下照片里最聪明的一个瞬间"
-  default_prompt: "Use $xxd-panel-062 to turn my photo into Clever Clumsy Line artwork."
+  default_prompt: "Use $xxd-panel-062 to turn my photo into Crooked Black Lines artwork."
 
 policy:
   allow_implicit_invocation: true
